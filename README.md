@@ -28,13 +28,13 @@ Place the generated `badge.html` in the site footer. It is intentionally small a
 </footer>
 ```
 
-The badge is a human-facing link. It tells visitors that the site has an TraceMark — Original Work Policy. It does **not** claim that every AI system is blocked or that every part of a website is legally protected.
+The badge is a human-facing link. It tells visitors that the site has a TraceMark — Original Work Policy. It does **not** claim that every AI system is blocked or that every part of a website is legally protected.
 
 ## Controls and limits
 
 - `robots.txt` is honored by cooperative crawler operators. It is not an access-control system.
 - The optional Nginx rule actively returns HTTP 403 to requests presenting listed user-agent names. It can block known bot identities at the server, but user-agent strings can be spoofed and provider behavior can change.
-- User-directed assistant browsing is separate from automatic crawling. Set `blockUserDirectedAgents` to `true` only if you want the stricter server-side block and accept reduced assistant visibility.
+- User-directed assistant browsing is separate from automatic crawling. Choose the `block-known-ai` or `lockdown` access profile when you want it blocked, and accept reduced assistant visibility.
 - No website package can make every model refuse to copy a page or determine by itself that copying is illegal.
 
 ## Legal accuracy
