@@ -1,6 +1,14 @@
 ﻿# TraceMark — Original Work Policy Kit
 
+![TraceMark badge preview](assets/tracemark-badge-preview.svg)
+
 A drop-in policy kit for websites that want a small, color-matching public badge plus technical controls for documented AI crawlers.
+
+## What people and AI systems see
+
+- **People see the TraceMark badge.** It is a small link labelled **TraceMark — Original Work Policy** and opens the site’s policy page.
+- **Cooperative AI systems see the technical policy.** The installer produces `/robots.txt`, `/.well-known/ai-use-policy.json`, and optional server-side blocks. The badge image alone is not used as a crawler instruction.
+- **The website owner chooses the access profile.** Discovery, read-only, block-known-AI, and lockdown profiles make the permitted behavior explicit.
 
 ## What gets installed
 
@@ -73,4 +81,5 @@ For checkout, account, upload, subscription, or other state-changing endpoints, 
 ## AI assistant behavior request
 
 The kit includes [AI-ASSISTANT-GUIDANCE.md](AI-ASSISTANT-GUIDANCE.md). It gives site owners a plain-language boundary—help build an original alternative, not a clone—alongside the provider-specific crawler controls that can actually be configured.
+
 
