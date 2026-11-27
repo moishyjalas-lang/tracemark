@@ -8,8 +8,17 @@
   'meta-externalagent'
 ];
 
-export const searchAgents = ['OAI-SearchBot', 'Claude-SearchBot', 'Amzn-SearchBot', 'MistralAI-Index', 'meta-webindexer', 'PerplexityBot'];
-export const userDirectedAgents = ['ChatGPT-User', 'Claude-User'];
+// Search bots are separate from training bots: blocking these can remove a site
+// from AI/search answers and, for Bing, Microsoft Copilot grounding.
+export const searchAgents = [
+  'OAI-SearchBot', 'Claude-SearchBot', 'Amzn-SearchBot', 'MistralAI-Index',
+  'meta-webindexer', 'PerplexityBot', 'bingbot', 'YouBot', 'Kagibot'
+];
+// These are documented as fetching pages at a user's direction. Some providers
+// say robots.txt may not apply, so server-side enforcement is the stronger layer.
+export const userDirectedAgents = [
+  'ChatGPT-User', 'Claude-User', 'Amzn-User', 'MistralAI-User', 'Perplexity-User'
+];
 export const safeReadMethods = new Set(['GET', 'HEAD', 'OPTIONS']);
 
 export const accessProfiles = {

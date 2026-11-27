@@ -14,6 +14,9 @@ test('block-known-ai adds user-directed agents and a custom blacklist', () => {
   const robots = buildRobots({ accessProfile: 'block-known-ai', additionalBlockedAgents: ['ExampleBot'] });
   assert.match(robots, /User-agent: ChatGPT-User/);
   assert.match(robots, /User-agent: Claude-User/);
+  assert.match(robots, /User-agent: bingbot/);
+  assert.match(robots, /User-agent: YouBot/);
+  assert.match(robots, /User-agent: Kagibot/);
   assert.match(robots, /User-agent: ExampleBot/);
   assert.match(buildNginx({ accessProfile: 'block-known-ai' }), /return 403/);
 });
@@ -40,6 +43,8 @@ test('policy does not claim ownership of a general layout', () => {
   const policy = buildPolicy({ owner: 'Example', rightsContact: 'rights@example.test', policyUrl: '/ai-use-policy', accessProfile: 'read-only' });
   assert.match(policy, /general layouts/);
   assert.match(policy, /read-only/);
+  assert.match(policy, /policyClauses/);
+  assert.match(policy, /No permission is granted/);
 });
 
 test('human policy asks assistants for an original alternative without promising a universal block', () => {

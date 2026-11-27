@@ -49,6 +49,10 @@ The badge is a human-facing link. It tells visitors that the site has a TraceMar
 
 This kit protects neither ideas nor a general page layout. It helps document and communicate restrictions around specific original expression, such as original text, images, artwork, video, and human-authored code. Review the legal pages and any complaint before using them.
 
+## The words behind the badge
+
+[POLICY-LANGUAGE-RESEARCH.md](POLICY-LANGUAGE-RESEARCH.md) records the provider-by-provider research and the exact sentence types TraceMark generates. The key result is deliberately plain: no text can command every AI model to stay away. TraceMark combines a visible rights notice, machine-readable policy clauses, provider-documented crawler rules, and optional server responses without making a false promise.
+
 ## Source maintenance
 
 `src/build.mjs` contains only provider identifiers documented by first-party sources. Re-check official provider crawler pages before release. See `provider-sources.md`.

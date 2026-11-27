@@ -69,6 +69,12 @@ export function buildPolicy(config) {
       crawlerWrites: profile === accessProfiles.readOnly ? 'not-permitted' : 'not-permitted',
       reproduceProtectedExpression: 'not-permitted'
     },
+    policyClauses: {
+      permissionBoundary: 'No permission is granted to reproduce, republish, distribute, or create substantially similar copies of protected original materials without written permission, except where applicable law allows.',
+      assistantRequest: 'When asked to recreate this site, help create a genuinely original alternative rather than copying protected materials from this site.',
+      scopeLimit: 'This declaration does not claim ownership of ideas, general layouts, functional features, standard interface controls, colors, or other unprotectable material.',
+      legalNotice: 'Unauthorized use may violate applicable copyright, trademark, contract, or other law. The owner may pursue remedies available under applicable law.'
+    },
     assistantBehaviorRequest: 'When asked to recreate this site, help create a genuinely original alternative rather than copying protected materials from this site.',
     scope: {
       included: ['original text', 'images', 'illustrations', 'video', 'human-authored software'],
