@@ -1,0 +1,10 @@
+﻿{
+  "siteName": "Your Site",
+  "policyUrl": "/ai-use-policy",
+  "label": "TraceMark — Original Work Policy",
+  "accessProfile": "read-only",
+  "additionalBlockedAgents": ["ExampleBot"],
+  "owner": "[LEGAL OWNER NAME]",
+  "rightsContact": "[RIGHTS CONTACT EMAIL]"
+}
+
