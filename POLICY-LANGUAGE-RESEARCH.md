@@ -47,6 +47,10 @@ RFC 9309 standardizes `robots.txt`, but explicitly says it is **not access autho
 3. Get jurisdiction-specific advice before a takedown, demand, or lawsuit.
 4. In the United States, consider copyright registration for valuable original works. The Copyright Office says registration rules affect litigation and remedies. A `TM` symbol can be used for a mark in use, but `®` is for a federally registered mark only.
 
+## How TraceMark stays reusable without losing its name
+
+TraceMark uses the MIT License for the code. MIT requires retention of its copyright and permission notice in copies or substantial portions, but it cannot truthfully force every fork to keep the project name. The project instead keeps brand use separate in `TRADEMARK-POLICY.md`: users can reuse the code, while the TraceMark name and badge are available only for truthful, non-confusing use. This follows the ordinary separation between copyright licensing and trademark source identification. It is not a registration claim and should be reviewed by counsel before commercial rollout.
+
 ## Primary sources reviewed
 
 - [OpenAI crawler overview](https://developers.openai.com/api/docs/bots)

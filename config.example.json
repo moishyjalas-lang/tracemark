@@ -3,6 +3,7 @@
   "policyUrl": "/ai-use-policy",
   "label": "TraceMark — Original Work Policy",
   "accessProfile": "read-only",
+  "contentUseLevel": "original-alternative",
   "additionalBlockedAgents": ["ExampleBot"],
   "owner": "[LEGAL OWNER NAME]",
   "rightsContact": "[RIGHTS CONTACT EMAIL]"

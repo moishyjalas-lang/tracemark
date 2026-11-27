@@ -6,6 +6,12 @@
 
 People and automated systems may access this site for its intended public purpose, subject to applicable law and the access controls published by this site.
 
+## Content-use level: `[LEVEL]`
+
+**Permitted by this declaration:** [PERMITTED USE]
+
+**Not permitted by this declaration:** [NOT PERMITTED USE]
+
 ## No permission to reproduce protected materials
 
 [OWNER] does not grant permission to reproduce, republish, distribute, or create substantially similar copies of this site’s protected original text, images, illustrations, videos, software, or other protected materials without written permission, except where applicable law allows.
@@ -23,6 +29,10 @@ This site uses the `[PROFILE]` crawler-access profile. The profile controls publ
 ## Important limits
 
 This policy states the owner’s requested boundary. It does not itself create copyright in ideas, general page layouts, features, methods, or standard interface controls. It binds another party only where a valid legal obligation applies, such as an accepted agreement or a provider’s documented technical policy.
+
+## TraceMark badge
+
+Where this site displays the unmodified TraceMark badge, it identifies this policy implementation. “TraceMark” is a project brand identifier, not a statement that this website has been legally certified or federally registered.
 
 ## Contact
 

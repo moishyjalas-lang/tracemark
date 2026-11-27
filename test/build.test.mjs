@@ -40,16 +40,23 @@ test('badge inherits the host site color and exposes human policy text', () => {
 });
 
 test('policy does not claim ownership of a general layout', () => {
-  const policy = buildPolicy({ owner: 'Example', rightsContact: 'rights@example.test', policyUrl: '/ai-use-policy', accessProfile: 'read-only' });
+  const policy = buildPolicy({ owner: 'Example', rightsContact: 'rights@example.test', policyUrl: '/ai-use-policy', accessProfile: 'read-only', contentUseLevel: 'original-alternative' });
   assert.match(policy, /general layouts/);
   assert.match(policy, /read-only/);
   assert.match(policy, /policyClauses/);
   assert.match(policy, /No permission is granted/);
+  assert.match(policy, /original-alternative/);
 });
 
 test('human policy asks assistants for an original alternative without promising a universal block', () => {
-  const policy = buildHumanPolicy({ owner: 'Example Co.', rightsContact: 'rights@example.test', accessProfile: 'read-only' });
+  const policy = buildHumanPolicy({ owner: 'Example Co.', rightsContact: 'rights@example.test', accessProfile: 'read-only', contentUseLevel: 'original-alternative' });
   assert.match(policy, /genuinely original alternative/);
   assert.match(policy, /read-only/);
   assert.doesNotMatch(policy, /every AI/);
+  assert.match(policy, /Content-use level/);
+  assert.match(policy, /Not permitted by this declaration/);
+});
+
+test('unknown content-use level fails loudly instead of silently weakening policy', () => {
+  assert.throws(() => buildPolicy({ contentUseLevel: 'anything-goes' }), /Unknown contentUseLevel/);
 });

@@ -9,6 +9,7 @@ A drop-in policy kit for websites that want a small, color-matching public badge
 - **People see the TraceMark badge.** It is a small link labelled **TraceMark — Original Work Policy** and opens the site’s policy page.
 - **Cooperative AI systems see the technical policy.** The installer produces `/robots.txt`, `/.well-known/ai-use-policy.json`, and optional server-side blocks. The badge image alone is not used as a crawler instruction.
 - **The website owner chooses the access profile.** Discovery, read-only, block-known-AI, and lockdown profiles make the permitted behavior explicit.
+- **The website owner chooses a content-use level.** For example, `original-alternative` lets systems read and reference public material while drawing a clear line against copying protected original expression.
 
 ## What gets installed
 
@@ -53,13 +54,17 @@ This kit protects neither ideas nor a general page layout. It helps document and
 
 [POLICY-LANGUAGE-RESEARCH.md](POLICY-LANGUAGE-RESEARCH.md) records the provider-by-provider research and the exact sentence types TraceMark generates. The key result is deliberately plain: no text can command every AI model to stay away. TraceMark combines a visible rights notice, machine-readable policy clauses, provider-documented crawler rules, and optional server responses without making a false promise.
 
+## Pick two settings: use level and access profile
+
+[USE-LEVELS.md](USE-LEVELS.md) provides four content-use levels. The recommended default is `original-alternative` + `read-only`: AI systems can read, link, and make an original alternative, but are not granted permission to train on or reproduce protected original expression. The access profile determines whether documented crawler requests are technically allowed; the use level states what the owner permits after access.
+
 ## Source maintenance
 
 `src/build.mjs` contains only provider identifiers documented by first-party sources. Re-check official provider crawler pages before release. See `provider-sources.md`.
 
-## License
+## License and TraceMark name
 
-MIT for this repository’s code and templates. A website owner remains responsible for their own content and policies.
+MIT applies to this repository’s code and templates. [TRADEMARK-POLICY.md](TRADEMARK-POLICY.md) governs use of the TraceMark name and badge: people can use the code, but may use the TraceMark identity only truthfully and without implying endorsement. A website owner remains responsible for their own content and policies.
 ## Active blocking in Node sites
 
 For an actual response block in a Node/Next/custom server, use the dependency-free guard:
