@@ -1,4 +1,4 @@
-﻿import http from 'node:http';
+import http from 'node:http';
 import { once } from 'node:events';
 import test from 'node:test';
 import assert from 'node:assert/strict';

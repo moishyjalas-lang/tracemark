@@ -1,4 +1,4 @@
-﻿# Provider sources
+# Provider sources
 
 These sources explain the purposes and controls used by the initial registry. Each entry is a provider-level website access control; it is not a claim about every model made by that provider.
 

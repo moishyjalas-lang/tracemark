@@ -1,4 +1,4 @@
-﻿# Crawler access profiles
+# Crawler access profiles
 
 Choose one profile. The package reports the choice in the policy file and generates the matching crawler instructions.
 

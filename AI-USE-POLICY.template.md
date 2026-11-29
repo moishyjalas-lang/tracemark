@@ -1,4 +1,4 @@
-﻿# TraceMark — Original Work Policy
+# TraceMark — Original Work Policy
 
 **Effective date:** [DATE]
 
