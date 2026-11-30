@@ -1,4 +1,4 @@
-# TraceMark — Original Work Policy Kit
+# TraceMark&trade; — Original Work Policy Kit
 
 ![TraceMark badge preview](assets/tracemark-badge-preview.svg)
 
@@ -6,7 +6,7 @@ A drop-in policy kit for websites that want a small, color-matching public badge
 
 ## What people and AI systems see
 
-- **People see the TraceMark badge.** It is a small link labelled **TraceMark — Original Work Policy** and opens the site’s policy page.
+- **People see the TraceMark&trade; badge.** It is a small link labelled **TraceMark — Original Work Policy** and opens the site’s policy page.
 - **Cooperative AI systems see the technical policy.** The installer produces `/robots.txt`, `/.well-known/ai-use-policy.json`, and optional server-side blocks. The badge image alone is not used as a crawler instruction.
 - **The website owner chooses the access profile.** Discovery, read-only, block-known-AI, and lockdown profiles make the permitted behavior explicit.
 - **The website owner chooses a content-use level.** For example, `original-alternative` lets systems read and reference public material while drawing a clear line against copying protected original expression.
