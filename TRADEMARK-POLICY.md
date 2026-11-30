@@ -1,6 +1,10 @@
 # TraceMark name and badge policy
 
-`TraceMark` and the TraceMark fingerprint badge are brand identifiers for this project. This document is a project usage policy, not a statement that the mark is federally registered. Use `TM` only if the project owner chooses to claim the mark in commerce; do **not** use `®` unless the relevant mark is federally registered for the relevant goods or services.
+`TraceMark` and the TraceMark fingerprint badge are brand identifiers for this project. This document is a project usage policy, not a statement that the mark is federally registered.
+
+**The project owner has chosen to claim the name, so TraceMark&trade; is used with `TM` on first prominent use.** `TM` makes a claim to an unregistered mark and costs nothing. Do **not** use `®` anywhere: it asserts a federal registration this project does not have, which is false, and in several countries asserting one falsely is a criminal offence. If the mark is ever registered, `®` becomes correct for the classes it is registered in and nowhere else.
+
+What an unregistered mark gives you is set out, with its limits, in [TRADEMARK-DEMAND.template.md](TRADEMARK-DEMAND.template.md) &mdash; which is also the letter to send if somebody uses the name in a way this policy does not allow. Read the permissions below before sending it: most use of the name is use this policy already permits, and a letter sent over permitted use is worse than no letter at all.
 
 ## The code stays reusable
 

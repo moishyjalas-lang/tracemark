@@ -1,4 +1,4 @@
-﻿export const trainingAgents = [
+export const trainingAgents = [
   'GPTBot',
   'ClaudeBot',
   'Google-Extended',

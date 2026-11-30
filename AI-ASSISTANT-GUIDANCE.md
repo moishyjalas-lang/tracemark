@@ -1,4 +1,4 @@
-﻿# AI assistant guidance and policy choices
+# AI assistant guidance and policy choices
 
 This document gives each site owner clear choices. It combines technical controls that specific providers document with a plain-language request for AI assistants.
 

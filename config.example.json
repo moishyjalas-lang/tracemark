@@ -1,5 +1,6 @@
-﻿{
+{
   "siteName": "Your Site",
+  "siteUrl": "https://example.com",
   "policyUrl": "/ai-use-policy",
   "label": "TraceMark — Original Work Policy",
   "accessProfile": "read-only",
@@ -8,4 +9,3 @@
   "owner": "[LEGAL OWNER NAME]",
   "rightsContact": "[RIGHTS CONTACT EMAIL]"
 }
-

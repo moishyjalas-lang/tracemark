@@ -1,4 +1,4 @@
-﻿import test from 'node:test';
+import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildBadge, buildHumanPolicy, buildNginx, buildPolicy, buildRobots } from '../src/build.mjs';
 
